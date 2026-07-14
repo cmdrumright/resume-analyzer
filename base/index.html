@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/paper-css/0.3.0/paper.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@fortawesome/fontawesome-free@5.15.4/css/all.min.css"
+    />
+    <title>Cory Drumright</title>
+    <style>
+      @page {
+        size: A4;
+      }
+      /* Self-contained A4 sizing so the page width does not depend on the
+         paper-css CDN loading. Each .sheet is one discrete printed page. */
+      .sheet {
+        width: 210mm;
+        min-height: 296mm;
+        box-sizing: border-box;
+        padding: 12mm 14mm;
+        background-color: #fafafa;
+        flex: none;
+        overflow: visible;
+        overflow-wrap: break-word;
+        word-break: break-word;
+        page-break-after: always;
+      }
+      .sheet:last-child {
+        page-break-after: auto;
+      }
+      @media screen {
+        .sheet {
+          box-shadow: 0 1px 6px rgba(0, 0, 0, 0.15);
+        }
+      }
+      body {
+        background-color: #f0f0f0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8mm;
+        min-height: 100vh;
+        margin: 0;
+        padding: 8mm 0;
+        font-family: "Georgia", serif;
+      }
+      .table td {
+        border: none;
+      }
+      /* Single-column, ATS-friendly section spacing */
+      .resume-section {
+        margin-bottom: 1.1rem;
+      }
+      .resume-section h3 {
+        letter-spacing: 0.03em;
+      }
+      .entry {
+        margin-bottom: 0.7rem;
+      }
+      .entry .meta {
+        color: #555;
+      }
+      ul.tight {
+        margin-top: 0.35rem;
+        margin-left: 1.15rem;
+      }
+      ul.tight li {
+        margin-bottom: 0.1rem;
+      }
+      @media print {
+        body {
+          background-color: #fff;
+        }
+        .sheet {
+          background-color: #fff;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="A4">
+    <div class="sheet">
+      <!-- HEADER -->
+      <header class="resume-section">
+        <h1
+          class="has-text-info-dark is-size-2 has-text-weight-light mb-1"
+        >
+          Cory <span class="has-text-weight-bold">Drumright</span>
+        </h1>
+        <h2 class="has-text-grey is-size-5 mb-2">
+          Full Stack Software Developer
+        </h2>
+        <nav class="breadcrumb is-size-7 mb-0">
+          <ul>
+            <li>
+              <span class="icon-text">
+                <span class="icon mr-1"><i class="fas fa-envelope"></i></span>
+                <span><a href="mailto:cdrumright@pm.me">cdrumright@pm.me</a></span>
+              </span>
+            </li>
+            <li>
+              <span class="icon-text">
+                <span class="icon ml-1 mr-1"><i class="fab fa-github"></i></span>
+                <span><a href="https://github.com/cmdrumright">github.com/cmdrumright</a></span>
+              </span>
+            </li>
+            <li>
+              <span class="icon-text">
+                <span class="icon ml-1 mr-1"><i class="fab fa-linkedin"></i></span>
+                <span><a href="https://linkedin.com/in/cory-drumright">linkedin.com/in/cory-drumright</a></span>
+              </span>
+            </li>
+          </ul>
+        </nav>
+        <hr class="mt-2 mb-3" />
+      </header>
+
+      <!-- SUMMARY -->
+      <section class="resume-section">
+        <h3 class="is-size-4 has-text-weight-semibold">Summary</h3>
+        <hr class="mt-2 mb-2" />
+        <p class="is-size-7">
+          Full Stack Software Developer with hands-on experience building
+          single-page and server-rendered web applications using JavaScript,
+          React, Next.js, Python, and Django. Over a decade of prior work in
+          controls engineering and IT administration brings proven strengths in
+          systems problem-solving, automation, and cross-functional
+          collaboration. Comfortable across the stack, including RESTful API
+          design, relational databases, version control, unit testing, and
+          Agile/Scrum delivery.
+        </p>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="resume-section" id="skills">
+        <h3 class="is-size-4 has-text-weight-semibold">Technical Skills</h3>
+        <hr class="mt-2 mb-2" />
+        <p class="is-size-7"><strong>Languages:</strong> JavaScript, Python, HTML5, CSS3, SQL</p>
+        <p class="is-size-7"><strong>Frameworks &amp; Libraries:</strong> React, Next.js, Django, Django REST Framework, Material UI, Tailwind CSS, Bulma</p>
+        <p class="is-size-7"><strong>Databases:</strong> SQLite, relational database design</p>
+        <p class="is-size-7"><strong>Tools &amp; Practices:</strong> Git, GitHub, RESTful API design, unit testing, object-oriented programming, responsive design, wireframing, Agile/Scrum</p>
+        <p class="is-size-7"><strong>Systems &amp; IT:</strong> PowerShell scripting, Windows Server, Microsoft 365, Intune/Autopilot, networking, backup &amp; disaster recovery</p>
+      </section>
+
+      <!-- TECHNICAL EXPERIENCE (NSS injected here) -->
+      <section class="resume-section" id="technical-experience">
+        <h3 class="is-size-4 has-text-weight-semibold">Technical Experience</h3>
+        <hr class="mt-2 mb-2" />
+        <p class="is-size-7">Please enable JavaScript</p>
+      </section>
+    </div>
+
+    <!-- PAGE 2 -->
+    <div class="sheet">
+      <!-- PROJECTS -->
+      <section class="resume-section" id="projects">
+        <h3 class="is-size-4 has-text-weight-semibold">Projects</h3>
+        <hr class="mt-2 mb-2" />
+        <p class="is-size-7">Please enable JavaScript</p>
+        <script type="module" src="./scripts/projects.js"></script>
+      </section>
+
+      <!-- EXPERIENCE (professional roles injected here) -->
+      <section class="resume-section" id="experience">
+        <h3 class="is-size-4 has-text-weight-semibold">Experience</h3>
+        <hr class="mt-2 mb-2" />
+        <p class="is-size-7">Please enable JavaScript</p>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="resume-section" id="education">
+        <h3 class="is-size-4 has-text-weight-semibold">Education</h3>
+        <hr class="mt-2 mb-2" />
+        <div class="entry">
+          <p class="has-text-weight-bold is-size-7">Nashville Software School</p>
+          <p class="is-size-7">Full Stack Web Development Bootcamp</p>
+          <p class="is-size-7 meta">Nov 2025 - May 2026</p>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="./scripts/techExperience.js"></script>
+    <script type="module" src="./scripts/experience.js"></script>
+  </body>
+</html>

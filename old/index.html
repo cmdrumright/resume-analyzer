@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/paper-css/0.3.0/paper.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bulma@0.9.3/css/bulma.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/@fortawesome/fontawesome-free@5.15.4/css/all.min.css"
+    />
+    <title>Cory Drumright</title>
+    <style>
+      @page {
+        size: A4;
+      }
+      .sheet {
+        padding: 5mm;
+        background-color: #fafafa;
+        flex: none;
+      }
+      body {
+        background-color: #f0f0f0;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        font-family: "Georgia", serif;
+      }
+      .table td {
+        border: none;
+      }
+    </style>
+  </head>
+
+  <body class="A4">
+    <div class="sheet">
+      <section class="section py-0 px-5">
+        <header>
+          <div class="columns is-vcentered mb-0">
+            <div class="column ml-2">
+              <h1
+                class="has-text-info-dark is-size-1-tablet is-size-2-mobile has-text-weight-light"
+              >
+                Cory <span class="has-text-weight-bold">Drumright</span>
+              </h1>
+              <h2 class="has-text-grey-light is-size-4">
+                Full Stack Software Developer
+              </h2>
+            </div>
+          </div>
+          <nav class="breadcrumb is-size-7">
+            <ul>
+              <li>
+                <span class="icon-text">
+                  <span class="icon mr-0">
+                    <i class="fas fa-envelope"></i>
+                  </span>
+                  <span>
+                    <a class="" href="mailto:youremail@email.com"
+                      >cdrumright@pm.me</a
+                    >
+                  </span>
+                </span>
+              </li>
+              <li>
+                <span class="icon-text">
+                  <span class="icon ml-1 mr-0">
+                    <i class="fab fa-github"></i>
+                  </span>
+                  <span>
+                    <a class="pl-0" href="http://github.com/cmdrumright">
+                      cmdrumright
+                    </a>
+                  </span>
+                </span>
+              </li>
+              <li>
+                <span class="icon-text">
+                  <span class="icon ml-1 mr-0">
+                    <i class="fab fa-linkedin"></i>
+                  </span>
+                  <span>
+                    <a
+                      class="pl-0"
+                      href="http://linkedin.com/in/cory-drumright"
+                    >
+                      cory-drumright
+                    </a>
+                  </span>
+                </span>
+              </li>
+            </ul>
+          </nav>
+        </header>
+      </section>
+      <section id="aboutMe" class="section py-2 px-5">
+        <div class="columns is-vcentered is-mobile">
+          <div class="column">
+            <h3 class="is-size-4 has-text-weight-bold">About Me</h3>
+            <hr class="mt-2 mb-2" />
+            <p class="mt-2 is-size-7">
+              I grew up learning various types of technology from my parents.
+              Between my Mom teaching me how to build our first computer and my
+              Dad teaching me how to work on cars, I was always curious about
+              how the world worked. My passion for problem solving has lead me
+              to continue learning and growing over the years. After designing
+              and programming controls systems for industrial machines and
+              running IT for a small bussiness, my journey has now taken me to
+              learning software developement.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section py-2 px-5">
+        <div class="columns">
+          <div class="column is-one-third">
+            <section id="additionalSkills" class="mt-5 is-size-7">
+              <h3 class="is-size-4 has-text-weight-semibold">Skills</h3>
+              <hr class="mt-2 mb-2" />
+              <p>HTML | CSS | JavaScript | Python</p>
+              <p>React | Material UI | Django | NextJS</p>
+            </section>
+            <section id="projects" class="mt-5 is-size-7">
+              <h3 class="is-size-4 has-text-weight-semibold">Projects</h3>
+              <hr class="mt-2 mb-2" />
+              <script type="module" src="./scripts/projects.js"></script>
+            </section>
+          </div>
+          <div class="column">
+            <section id="technical-experience">
+              <h3 class="is-size-4 has-text-weight-semibold">
+                Technical Experience
+              </h3>
+              <p>Please enable JavaScript</p>
+              <script type="module" src="./scripts/techExperience.js"></script>
+            </section>
+            <section id="experience">
+              <h3 class="is-size-4 has-text-weight-semibold">Experience</h3>
+              <p>Please enable JavaScript</p>
+              <script type="module" src="./scripts/experience.js"></script>
+            </section>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div class="sheet">
+      <section class="m-3" id="experience-cont">
+        <h3 class="is-size-4 has-text-weight-semibold">Experience Continued</h3>
+        <p>Please enable JavaScript</p>
+        <script type="module" src="./scripts/experienceCont.js"></script>
+      </section>
+      <section id="education" class="mt-5 mx-3">
+        <h3 class="is-size-4 has-text-weight-semibold">Education</h3>
+        <hr class="mt-2 mb-2" />
+        <div class="columns">
+          <div class="column is-narrow">
+            <p class="is-size-7">Nov 2025 - May 2026</p>
+          </div>
+          <div class="column">
+            <p class="has-text-weight-bold">Nashville Software School</p>
+            <p class="is-size-7">Web Developement Bootcamp</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
